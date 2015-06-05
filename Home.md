@@ -15,7 +15,7 @@ JPO has two main flavours:
 Reactive programming is progressively ruling the world. The current db persistence solutions are natively blocking. JPO brings non-blocking programming to the database persistence world.
 Have a look at the non-blocking API:
 
-## JPO plays fine with vertx3
+## JPO plays fine with Vertx3
 Have you ever used Vertx? You should not try if are afraid of falling in love with it!
 JPO-RX integrates natively with Vertx to reach incredible performance levels!
 Check out to use JPO with Vertx3 here:
