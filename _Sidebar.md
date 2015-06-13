@@ -1,5 +1,5 @@
-[[home]]
-[[changelog]]
+* [[home]]
+* [[changelog]]
 
 **JPO-RX**
 - Configuration
