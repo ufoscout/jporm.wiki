@@ -1,6 +1,6 @@
 **JPO basics**
-* [[home]]
-* [[changelog]]
+* [[Home]]
+* [[Changelog]]
 
 **JPO-RX**
 - Configuration
