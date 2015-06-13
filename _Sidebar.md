@@ -1,3 +1,6 @@
+[[home]]
+[[changelog]]
+
 **JPO-RX**
 - Configuration
   - Default
