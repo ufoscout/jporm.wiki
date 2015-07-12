@@ -1,4 +1,4 @@
-
+Creation of a new instance of JpoRx:
 
     import javax.sql.DataSource;
     import com.jporm.rx.session.datasource.JpoRxDataSourceBuilder;
