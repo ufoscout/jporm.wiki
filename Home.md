@@ -1,11 +1,13 @@
 # Welcome to the jporm wiki!
 
 JPO is an extremely lightweight pojo persistent layer. It permits to persist plain java bean to DB tables in a easy and natural way.
-JPO is not a replacement for JPA or Hibernate-like technologies. Lovers of such a tools should stay with them. On the contrary, it tries to fill the gap between the too low level db interactions based on manual SQL writing and the too high level db interactions technologies (e.g. JPA) that completely hide the detail of what is happening under the hood.
 
 JPO main job is to map Plain Old Java Objects to db tables. There are no stateful entities or object life cycles.
 
 JPO generates the needed SQL code based on the bean structure and offers a simple API to perform basic CRUD actions and complex SQL queries.
+
+JPO is not a replacement for JPA or Hibernate-like technologies. Lovers of such a tools should stay with them. On the contrary, it tries to fill the gap between the too low level db interactions based on manual SQL writing and the too high level db interactions technologies (e.g. JPA) that completely hide the detail of what is happening under the hood.
+In addition, when used together with the [vertx-mysql-postgresql-client](https://github.com/vert-x3/vertx-mysql-postgresql-client), it offers a full non-blocking stack for a pure reactive experience.
 
 ## JPO's two flavours: blocking and NON-BLOCKING!
 JPO has two main flavours:
