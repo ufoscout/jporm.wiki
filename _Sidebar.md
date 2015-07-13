@@ -5,7 +5,7 @@
 **JPO-RX**
 - Configuration
   - [[Default|JpoRx Configuration Default]]
-  - [[With Vertx3|Editing JpoRx Configuration With Vertx3]]
+  - [[With Vertx3|JpoRx Configuration With Vertx3]]
 - Simple CRUD action
   - Prepare the beans
   - CRUD
